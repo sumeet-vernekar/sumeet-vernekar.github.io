@@ -1,1 +1,131 @@
-Hello World
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Sumeet Vernekar — Resume</title>
+		<style>
+			body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; margin: 0; padding: 24px; color: #111; background: #f7f8fb }
+			.container { max-width: 900px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 10px; box-shadow: 0 6px 24px rgba(20,20,40,0.06) }
+			.header { display:flex; gap:20px; align-items:center }
+			.photo { width:120px; height:120px; border-radius:8px; background:#e9eef8; display:flex; align-items:center; justify-content:center; overflow:hidden }
+			.photo img { width:100%; height:100%; object-fit:cover }
+			h1 { margin:0; font-size:28px }
+			p.lead { margin:6px 0 0 0; color:#444 }
+			.contact { margin-top:12px; display:flex; gap:12px; flex-wrap:wrap }
+			.contact a { color:#0366d6; text-decoration:none }
+			.actions { margin-top:18px }
+			.btn { display:inline-block; background:#0366d6; color:#fff; padding:10px 14px; border-radius:6px; text-decoration:none }
+			.resume-embed { margin-top:18px; border:1px solid #e6e9ef }
+			.section { margin-top:20px }
+			.placeholder-note { font-size:13px; color:#666 }
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<div class="header">
+				<div class="photo" id="photo">
+					<!-- Place your profile photo at `assets/photo.jpg` to show here -->
+					<img src="assets/photo.jpg" alt="Sumeet Vernekar" onerror="this.style.display='none'" />
+				</div>
+				<div>
+					<h1>Sumeet Vernekar</h1>
+					<p class="lead">Software Architect</p>
+					<div class="contact">
+						<div><strong>Email:</strong> <a href="mailto:hello@example.com">sumeet.vernekar@gmail.com</a></div>
+						<div><strong>Phone:</strong> <a href="tel:+918087808912">+91 8087808912</a></div>
+						<div><strong>Location:</strong> Pune, India</div>
+						<div><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/sumeetvernekar" target="_blank" rel="noopener">linkedin.com/in/sumeetvernekar</a></div>
+					</div>
+				</div>
+
+			</div>
+
+			<div class="actions">
+				<a class="btn" href="assets/Resume_Sumeet_Vernekar.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+				<span style="margin-left:12px;color:#666;font-size:13px">or scroll to preview below</span>
+			</div>
+
+			<div class="resume-embed">
+				<iframe src="assets/Resume_Sumeet_Vernekar.pdf" width="100%" height="700" style="border:0"></iframe>
+			</div>
+
+			<div class="section">
+				<h2>Summary</h2>
+				<p>Software engineering professional with 12 years of experience in designing and developing robust, scalable applications. Skilled in collaborating across teams to drive projects from concept to completion while adapting to evolving business needs. Proficient in multiple programming languages, frameworks, and tools, with a consistent focus on delivering high-quality, maintainable solutions.</p>
+			</div>
+
+			<div class="section">
+				<h2>Skills</h2>
+				<p><strong>Languages:</strong> Java, Go, Python</p>
+				<p><strong>Frameworks:</strong> Spring Boot, Spring Security, Hibernate, GORM</p>
+				<p><strong>Cloud & DevOps:</strong> AWS, GCP, Docker, Kubernetes, Terraform, CI/CD, Maven, Gradle, Git, Linux</p>
+				<p><strong>Databases:</strong> MySQL, Spanner, DynamoDB, MongoDB</p>
+				<p><strong>Messaging:</strong> RabbitMQ, Kafka</p>
+				<p><strong>Monitoring:</strong> Grafana, Kibana</p>
+				<p><strong>Testing:</strong> JUnit, Mockito</p>
+			</div>
+
+			<div class="section">
+				<h2>Experience</h2>
+
+				<h3>Senior Software Engineer — Addverb (acquihire)</h3>
+				<div><em>Jul 2024 - Present, Pune, India</em></div>
+				<ul>
+					<li>Led development of scalable software solutions to optimize supply chain operations.</li>
+					<li>Redesigned order wave allocation system, achieving a 5x performance improvement.</li>
+					<li>Resolved critical memory leaks (YourKit), reducing memory footprint by 30%.</li>
+					<li>Enhanced RabbitMQ consumption with bulk processing and prefetch tuning, boosting throughput 20x.</li>
+					<li>Established metrics-driven engineering practices (instrumentation, logging, monitoring, alerting).</li>
+				</ul>
+
+				<h3>Senior Software Engineer — Takeoff Technologies</h3>
+				<div><em>Aug 2022 - June 2024, Pune, India</em></div>
+				<ul>
+					<li>Spearheaded transformation from monolith to multi-tenant microservices, improving latency and throughput.</li>
+					<li>Designed serverless microservices and data pipelines to accelerate feature delivery.</li>
+					<li>Built event-driven architectures using Google Cloud Functions.</li>
+				</ul>
+
+				<h3>Senior Software Engineer — Accenture</h3>
+				<div><em>May 2020 - July 2022, Pune, India</em></div>
+				<ul>
+					<li>Reconstructed user onboarding platform and migrated legacy stack to AWS.</li>
+					<li>Implemented blue-green deployments for log ingestion pipeline, achieving zero downtime.</li>
+					<li>Automated cloud infrastructure deployments for MSS LCP components.</li>
+				</ul>
+
+				<h3>Software Engineer — Symantec</h3>
+				<div><em>Sept 2013 - April 2020, Pune, India</em></div>
+				<ul>
+					<li>Designed and built a log reporting platform, reducing report generation time by 90%.</li>
+					<li>Engineered a one-click CI/CD pipeline using Terraform and Jenkins.</li>
+					<li>Architected scalable AWS solutions, achieving infrastructure cost savings.</li>
+				</ul>
+			</div>
+
+			<div class="section">
+				<h2>Certifications</h2>
+				<ul>
+					<li>Certified AWS Developer</li>
+					<li>ICAgile Certified Professional (ICP)</li>
+				</ul>
+			</div>
+
+			<div class="section">
+				<h2>Education</h2>
+				<p><strong>Master of Engineering - Computer Engineering</strong>, Pune Institute of Computer Technology — Pune, India</p>
+				<p><strong>Bachelor of Engineering - Information Technology</strong>, Bharat Ratna Indira Gandhi College of Engineering — Solapur, India</p>
+			</div>
+
+			<div class="section">
+				<h2>Contact</h2>
+				<p><strong>Email:</strong> <a href="mailto:sumeet.vernekar@gmail.com">sumeet.vernekar@gmail.com</a></p>
+				<p><strong>Phone:</strong> <a href="tel:+918087808912">+91 80878 08912</a></p>
+				<p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/sumeetvernekar" target="_blank" rel="noopener">linkedin.com/in/sumeetvernekar</a></p>
+				<p><strong>Location:</strong> Pune, India</p>
+			</div>
+
+		</div>
+	</body>
+</html>
